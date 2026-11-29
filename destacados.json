@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-11-28T14:54:21.364711+00:00",
+  "actualizado": "2026-11-29T14:53:24.518711+00:00",
   "fuente": "larioja.com",
   "eventos": [
     {
-      "titulo": "'Doce'",
+      "titulo": "Ara Malikian",
+      "categoria": "Conciertos",
+      "enlace": "https://agenda.larioja.com/evento/ara-malikian-817173.html",
+      "fuente": "larioja.com"
+    },
+    {
+      "titulo": "'Del diseño a la pantalla'",
       "categoria": "Exposiciones",
-      "enlace": "https://agenda.larioja.com/evento/doce-853727.html",
+      "enlace": "https://agenda.larioja.com/evento/del-diseno-a-la-pantalla-851006.html",
       "fuente": "larioja.com"
     },
     {
-      "titulo": "'La peor payasa del mundo'",
-      "categoria": "Planes con niños",
-      "enlace": "https://agenda.larioja.com/evento/la-peor-payasa-del-mundo-854327.html",
-      "fuente": "larioja.com"
-    },
-    {
-      "titulo": "'Por lo que sea'",
-      "categoria": "Espectáculos",
-      "enlace": "https://agenda.larioja.com/evento/por-lo-que-sea-854778.html",
+      "titulo": "VI Concurso Fotográfico Ciudad de Calahorra",
+      "categoria": "Exposiciones",
+      "enlace": "https://agenda.larioja.com/evento/vi-concurso-fotografico-ciudad-de-calahorra-852751.html",
       "fuente": "larioja.com"
     }
   ]
