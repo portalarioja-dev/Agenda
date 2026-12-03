@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-12-02T00:54:35.670072+00:00",
+  "actualizado": "2026-12-03T06:02:07.423098+00:00",
   "fuente": "larioja.com",
   "eventos": [
     {
-      "titulo": "'Cultura a la Riojana'",
+      "titulo": "'Divulgaciencia 2026'",
       "categoria": "Conferencias",
-      "enlace": "https://agenda.larioja.com/evento/cultura-a-la-riojana-855009.html",
+      "enlace": "https://agenda.larioja.com/evento/divulgaciencia-2026-855142.html",
       "fuente": "larioja.com"
     },
     {
-      "titulo": "'Hänsel und Gretel'",
+      "titulo": "Open mic de comedia",
+      "categoria": "Espectáculos",
+      "enlace": "https://agenda.larioja.com/evento/open-mic-de-comedia-855173.html",
+      "fuente": "larioja.com"
+    },
+    {
+      "titulo": "'Naza'",
       "categoria": "Cineclub",
-      "enlace": "https://agenda.larioja.com/evento/hänsel-und-gretel-854803.html",
-      "fuente": "larioja.com"
-    },
-    {
-      "titulo": "Pop Session",
-      "categoria": "Conciertos",
-      "enlace": "https://agenda.larioja.com/evento/pop-session-854805.html",
+      "enlace": "https://agenda.larioja.com/evento/naza-855014.html",
       "fuente": "larioja.com"
     }
   ]
