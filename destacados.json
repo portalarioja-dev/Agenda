@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-12-09T19:50:34.869452+00:00",
+  "actualizado": "2026-12-10T21:48:30.430320+00:00",
   "fuente": "larioja.com",
   "eventos": [
     {
-      "titulo": "'Open Mic'",
+      "titulo": "Concierto de navidad",
       "categoria": "Conciertos",
-      "enlace": "https://agenda.larioja.com/evento/open-mic-855346.html",
+      "enlace": "https://agenda.larioja.com/evento/concierto-de-navidad-855529.html",
       "fuente": "larioja.com"
     },
     {
-      "titulo": "'Sanidad, primera planta'",
-      "categoria": "Varios",
-      "enlace": "https://agenda.larioja.com/evento/sanidad-primera-planta-855398.html",
+      "titulo": "A solas con Miguel Jiménez",
+      "categoria": "Conciertos",
+      "enlace": "https://agenda.larioja.com/evento/a-solas-con-miguel-jimenez-855527.html",
       "fuente": "larioja.com"
     },
     {
-      "titulo": "'Cultura a la riojana'",
-      "categoria": "Conferencias",
-      "enlace": "https://agenda.larioja.com/evento/cultura-a-la-riojana-855476.html",
+      "titulo": "'Letras taninas'",
+      "categoria": "Libros",
+      "enlace": "https://agenda.larioja.com/evento/letras-taninas-855528.html",
       "fuente": "larioja.com"
     }
   ]
