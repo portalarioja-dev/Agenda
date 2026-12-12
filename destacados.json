@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-12-11T22:45:06.469220+00:00",
+  "actualizado": "2026-12-12T21:25:47.793198+00:00",
   "fuente": "larioja.com",
   "eventos": [
     {
-      "titulo": "'El cuco de Varea'",
-      "categoria": "Exposiciones",
-      "enlace": "https://agenda.larioja.com/evento/el-cuco-de-varea-853279.html",
-      "fuente": "larioja.com"
-    },
-    {
-      "titulo": "'El arranque… y nos vamos'",
-      "categoria": "Espectáculos",
-      "enlace": "https://agenda.larioja.com/evento/el-arranque…-y-nos-vamos-855561.html",
-      "fuente": "larioja.com"
-    },
-    {
-      "titulo": "'Gamificación: Carcassonne'",
+      "titulo": "'Lectaurante'",
       "categoria": "Planes con niños",
-      "enlace": "https://agenda.larioja.com/evento/gamificacion-carcassonne-855574.html",
+      "enlace": "https://agenda.larioja.com/evento/lectaurante-855590.html",
+      "fuente": "larioja.com"
+    },
+    {
+      "titulo": "'El imaginario de Magomino'",
+      "categoria": "Planes con niños",
+      "enlace": "https://agenda.larioja.com/evento/el-imaginario-de-magomino-855588.html",
+      "fuente": "larioja.com"
+    },
+    {
+      "titulo": "Visita teatralizada",
+      "categoria": "Visitas guiadas",
+      "enlace": "https://agenda.larioja.com/evento/visita-teatralizada-825499.html",
       "fuente": "larioja.com"
     }
   ]
