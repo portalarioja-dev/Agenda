@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-12-19T11:22:05.529580+00:00",
+  "actualizado": "2026-12-20T11:28:58.921615+00:00",
   "fuente": "larioja.com",
   "eventos": [
     {
-      "titulo": "'Rockbin Hood'",
+      "titulo": "XIV Open Mercado",
+      "categoria": "Ferias",
+      "enlace": "https://agenda.larioja.com/evento/xiv-open-mercado-766526.html",
+      "fuente": "larioja.com"
+    },
+    {
+      "titulo": "'La Mona Simona'",
       "categoria": "Planes con niños",
-      "enlace": "https://agenda.larioja.com/evento/rockbin-hood-828483.html",
+      "enlace": "https://agenda.larioja.com/evento/la-mona-simona-797825.html",
       "fuente": "larioja.com"
     },
     {
-      "titulo": "'Tres en raya'",
+      "titulo": "'Cuadros de amor y humor al fresco'",
       "categoria": "Teatro",
-      "enlace": "https://agenda.larioja.com/evento/tres-en-raya-843253.html",
-      "fuente": "larioja.com"
-    },
-    {
-      "titulo": "'XXI Salón de Otoño de Pintura y Escultura de La Rioja'",
-      "categoria": "Exposiciones",
-      "enlace": "https://agenda.larioja.com/evento/xxi-salon-de-otono-de-pintura-y-escultura-de-la-rioja-855798.html",
+      "enlace": "https://agenda.larioja.com/evento/cuadros-de-amor-y-humor-al-fresco-812442.html",
       "fuente": "larioja.com"
     }
   ]
