@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-12-24T13:04:29.429599+00:00",
+  "actualizado": "2026-12-25T12:56:19.886057+00:00",
   "fuente": "larioja.com",
   "eventos": [
-    {
-      "titulo": "Gianni Decor",
-      "categoria": "Conciertos",
-      "enlace": "https://agenda.larioja.com/evento/gianni-decor-856238.html",
-      "fuente": "larioja.com"
-    },
-    {
-      "titulo": "Bass in a Voice Quartet",
-      "categoria": "Conciertos",
-      "enlace": "https://agenda.larioja.com/evento/bass-in-a-voice-quartet-856239.html",
-      "fuente": "larioja.com"
-    },
     {
       "titulo": "AFLI",
       "categoria": "Conciertos",
       "enlace": "https://agenda.larioja.com/evento/afli-856242.html",
+      "fuente": "larioja.com"
+    },
+    {
+      "titulo": "Denominación de Origen",
+      "categoria": "Conciertos",
+      "enlace": "https://agenda.larioja.com/evento/denominacion-de-origen-827269.html",
+      "fuente": "larioja.com"
+    },
+    {
+      "titulo": "'La vida moderna'",
+      "categoria": "Espectáculos",
+      "enlace": "https://agenda.larioja.com/evento/la-vida-moderna-814113.html",
       "fuente": "larioja.com"
     }
   ]
