@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-12-25T12:56:19.886057+00:00",
+  "actualizado": "2026-12-26T12:16:23.704791+00:00",
   "fuente": "larioja.com",
   "eventos": [
-    {
-      "titulo": "AFLI",
-      "categoria": "Conciertos",
-      "enlace": "https://agenda.larioja.com/evento/afli-856242.html",
-      "fuente": "larioja.com"
-    },
-    {
-      "titulo": "Denominación de Origen",
-      "categoria": "Conciertos",
-      "enlace": "https://agenda.larioja.com/evento/denominacion-de-origen-827269.html",
-      "fuente": "larioja.com"
-    },
     {
       "titulo": "'La vida moderna'",
       "categoria": "Espectáculos",
       "enlace": "https://agenda.larioja.com/evento/la-vida-moderna-814113.html",
+      "fuente": "larioja.com"
+    },
+    {
+      "titulo": "'Imaginando las cuatro estaciones'",
+      "categoria": "Planes con niños",
+      "enlace": "https://agenda.larioja.com/evento/imaginando-las-cuatro-estaciones-856408.html",
+      "fuente": "larioja.com"
+    },
+    {
+      "titulo": "'Un gigante egoísta'",
+      "categoria": "Planes con niños",
+      "enlace": "https://agenda.larioja.com/evento/un-gigante-egoista-856410.html",
       "fuente": "larioja.com"
     }
   ]
